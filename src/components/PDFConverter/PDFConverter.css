@@ -1,0 +1,111 @@
+.converter {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  margin: 0 auto;
+  font-family: "Outfit", sans-serif;
+  padding: 25px;
+  max-width: 400px;
+  margin: 0 auto;
+}
+
+.converter-header h2 {
+  font-size: 2rem;
+  margin-bottom: 6px;
+  background-color: transparent;
+  color: #84A282;
+}
+
+.converter-header p {
+  font-size: 18px;
+  margin-bottom: 24px;
+  background-color: transparent;
+}
+
+.converter-picture,
+.converter-name {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-width: 400px;
+  border: 1px solid #F8BED7;
+  background-color: #F6E2E9;
+  border-radius: 8px;
+  padding: 14px;
+  margin: 0 0 20px 0;
+}
+
+.converter-picture p,
+.converter-name p {
+  font-size: 18px;
+  font-weight: 500;
+  color: #0f172a;
+  background-color: transparent;
+}
+
+.converter input {
+  padding: 8px;
+  border: 1px solid #F8BED7;
+  border-radius: 5px;
+  color: #0f172a;
+}
+
+.converter input::placeholder {
+  color: #64748b;
+}
+
+.converter-name .name-btn {
+  padding: 8px 12px;
+  background-color: #84A282;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.converter-name .name-btn:hover {
+  background-color: #8B4513;
+}
+
+.name-btn:focus-visible {
+  outline: 3px solid #0f172a;
+  outline-offset: 2px;
+}
+.name-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+
+.file-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-width: 400px;
+  margin-bottom: 20px;
+}
+
+.file-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  background-color: #ffffff;
+}
+
+.file-thumb {
+  width: 56px;
+  height: 56px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+.file-name {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
