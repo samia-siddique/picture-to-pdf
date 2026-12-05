@@ -65,11 +65,8 @@ const PDFConverter = () => {
         <div className="file-list">
           {files.map((file, index) => (
             <div className="file-item" key={index}>
-              <img
-                src={URL.createObjectURL(file)}
-                className="file-thumb"
-              />
-              <button onClick={() => handleRemove(index)}>✕</button>
+              <img src={URL.createObjectURL(file)} className="file-thumb" />
+              <img src="/close.png" alt="close" onClick={() => handleRemove(index)} />
             </div>
           ))}
         </div>

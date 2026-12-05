@@ -27,9 +27,9 @@ const PDFReady = ({ name, pdfBytes }) => {
   };
 
   return (
-    <div>
+    <div className="ready">
       <h2>Your PDF is Ready!</h2>
-      <p>{name}</p>
+      <p>{name}<span>.pdf</span></p>
 
       <div className="save-btn">
         <button onClick={handleSave}>Save</button>
