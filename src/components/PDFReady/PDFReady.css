@@ -68,3 +68,16 @@
   outline: 3px solid #0f172a;
   outline-offset: 2px;
 }
+
+@media (max-width: 468px) {
+  .ready {
+    margin: 30px;
+    justify-content: center;
+    border-radius: 14px;
+    margin-top: 120px;
+  }
+
+  .save-btn{
+    border-radius: 7px;
+  }
+}
